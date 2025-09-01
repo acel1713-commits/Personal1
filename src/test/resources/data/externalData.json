@@ -1,0 +1,16 @@
+{
+  "users":{
+    "Gscruz":{"userName": "Gscruz", "password": "tzwc2f.Pq02", "status": "active", "role": "EVI" },
+    "Marvizu":{"userName": "Marvizu", "password": "bo5udr.Pq02", "status": "active", "role": "ESAC" },
+    "Dperalta":{"userName": "Dperalta", "password": "wv6qxu.Pq02", "status": "active", "role": "Coordinador" }
+  },
+  "comentarios": {
+    "Buzones": {"creditCard":  "4500784525692341", "CVV":  "074", "DueDate":  "02/26"},
+    "Cotizar lo cotizable": {"creditCard":  "4500784525692341", "CVV":  "074", "DueDate":  "02/26"},
+    "Atender cierre": {"creditCard":  "4500784525692341", "CVV":  "074", "DueDate":  "02/26"},
+    "Junta Diaria": {"buscador1":  "SILANES", "Razones":  "Prueba automatizada", "DueDate":  "09/07/26"},
+    "Cerrar Oferta": {"creditCard":  "4500784525692341", "CVV":  "074", "DueDate":  "02/26"}
+  },
+
+  "platform": "Test_01"
+}
